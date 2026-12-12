@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.env
+!.env.example
+secrets.*
+*.pem
+*.key
+
+# GLPI runtime data and backups
+config/
+files/
+*.sql
+*.tgz
+*.tar.gz
+glpi-backup*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw screenshots (review and copy clean ones into docs/screenshots/)
+screenshots-raw/
